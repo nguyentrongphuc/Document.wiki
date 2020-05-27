@@ -1,4 +1,7 @@
-copied from https://medium.com/swlh/how-to-get-more-work-done-in-a-single-working-day-than-most-people-do-in-a-week-9b25882c43d0
+> copied from https://medium.com/swlh/how-to-get-more-work-done-in-a-single-working-day-than-most-people-do-in-a-week-9b25882c43d0
+
+> by Thomas Oppong, 8 min read
+
 
 Take a minute and think about your typical day. Start from the moment you start work to until you call it a day and stop working.
 
