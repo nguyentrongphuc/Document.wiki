@@ -21,7 +21,6 @@ To change how you work, and get more done in less time, you have to be open to t
 It requires measuring your current patterns to find what works and what can be improved. Once you do that you can look for ways to get more accomplished without just increasing your to-do list.
 
 ## Timing is everything if you are really serious about getting more done every day
-
 _“Productivity is the deliberate, strategic investment of your time, talent, intelligence, energy, resources, and opportunities in a manner calculated to move you measurably closer to meaningful goals.”_ — Dan S. Kennedy
 
 A good first step to increasing your productivity is to create a personal routine that coincides with when you are at your best each day.
